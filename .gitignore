@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.tar.gz
+.DS_Store
+.vscode/
+migration_backup_*.tar.gz
